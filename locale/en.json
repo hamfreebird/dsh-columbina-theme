@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Columbina theme",
+    "description": "Turns the web GUI into a moonlit Columbina theme: the full-window wallpaper behind deep-indigo glass, ice-blue accents, a serif Columbina wordmark, moon phases, and a line of verse. It is dark-only and overrides the Appearance font choice while on; disable the bundle to restore the standard look."
+  }
+}
