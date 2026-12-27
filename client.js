@@ -245,7 +245,7 @@ body[data-ds-dark-theme] {
 
 /* ---------- window chrome and glass ---------- */
 #root div:has(> [data-shell-bottom]) {
-  background: transparent !important;
+  background: rgba(2, 5, 20, 0.05) !important;
 }
 
 #root div:has(> [data-slot="sidebar"]) {
