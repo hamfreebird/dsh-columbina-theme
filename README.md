@@ -4,6 +4,10 @@
 
 > 本项目是非官方粉丝作品，与 DeepSeek、HoYoverse / miHoYo 均无关联，也未获其赞助或认可。壁纸仅作非商业粉丝分享；原创代码许可证与素材权利范围不同，请先阅读[权利、素材与第三方许可](THIRD_PARTY_NOTICES.md)。
 
+## DSH Plugin 收录授权
+
+This project authorizes [DSH Plugin](https://dsh-plugin.org/) to list this repository and display its plugin information on the site.
+
 ## 特性
 
 - **全窗壁纸**：壁纸固定铺满整个窗口，视觉焦点偏向角色；其上叠加深靛蓝薄纱，侧栏、中心区域和输入框使用半透明玻璃效果。开启主题时强制深色外观。
