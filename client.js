@@ -244,22 +244,22 @@ body[data-ds-dark-theme] {
 }
 
 /* ---------- window chrome and glass ---------- */
-#root > div:has(> [data-shell-bottom]) {
+#root div:has(> [data-shell-bottom]) {
   background: transparent !important;
 }
 
-#root > div > div:has(> [data-slot="sidebar"]) {
+#root div:has(> [data-slot="sidebar"]) {
   background: linear-gradient(180deg, rgba(4, 8, 26, 0.74) 0%, rgba(4, 8, 26, 0.60) 100%) !important;
   -webkit-backdrop-filter: blur(26px) saturate(1.18);
   backdrop-filter: blur(26px) saturate(1.18);
   border-right: 1px solid rgba(173, 198, 255, 0.14) !important;
 }
 
-#root > div > div:has(> div > [data-slot="main"]) {
+#root div:has(> div > [data-slot="main"]) {
   background: linear-gradient(180deg, rgba(5, 10, 30, 0.44) 0%, rgba(5, 10, 30, 0.30) 34%, rgba(4, 8, 28, 0.46) 100%) !important;
 }
 
-html[data-windows-titlebar] #root > div:has(> [data-shell-bottom])::before {
+html[data-windows-titlebar] #root div:has(> [data-shell-bottom])::before {
   background: linear-gradient(90deg, rgba(4, 7, 22, 0.94) 0%, rgba(7, 12, 34, 0.88) 55%, rgba(4, 7, 22, 0.92) 100%) !important;
   -webkit-backdrop-filter: blur(24px) saturate(1.1);
   backdrop-filter: blur(24px) saturate(1.1);

@@ -1,29 +1,26 @@
 # Columbina 主题 · 安装说明
 
-适用于 **DeepSeek Harness Desktop**。本主题在 **DSH 0.3.0-rc.5 / Windows 桌面版** 上制作并验证；清单声明的兼容范围是 `engines.dsh: ^0.3.0-rc.5`，其他 DSH 版本和操作系统尚未验证。
+适用于 **DeepSeek Harness Desktop 0.4.0-rc.1 / Windows**（插件版本 **1.1.0**）。`package.json` 声明的兼容范围是 `engines.dsh: ^0.4.0-rc.1`；其他 DSH 版本和操作系统尚未验证。
+
+> **版本对应关系**：DSH 0.4.0-rc.1 请使用当前 `main` 的 v1.1.0。GitHub Releases 中现有的 **v1.0.0 只适用于 DSH 0.3.0-rc.5**，DSH 0.4.0-rc.1 会拒绝安装它；反过来，DSH 0.3.0-rc.5 也请使用 v1.0.0 Release，不要安装当前 `main`。
 
 ## 包内容
 
-**GitHub 仓库根目录**本身就是可安装的插件包，包含 `package.json`、`client.js`、`cordis.patch.yml`、`assets/` 等文件。
+**GitHub 仓库 `main` 根目录**本身就是 v1.1.0 的可安装插件包，包含 `package.json`、`client.js`、`cordis.patch.yml`、`assets/` 等文件。当前版本通过 GitHub 源码或 Git 地址安装。
 
-**GitHub Release 压缩包**解压后包含：
+现有的 v1.0.0 Release 压缩包对应 DSH 0.3.0-rc.5（内含 `columbina-skin/`、壁纸副本、安装说明与许可文件），不适用于 DSH 0.4.0-rc.1。
 
-- `columbina-skin/` — 可安装的完整主题插件目录，含 `assets/columbina-wallpaper.jpg` 和 `assets/running-whale.png`。
-- `wallpaper/Columbina-wallpaper.jpg` — 独立的壁纸原图副本，方便个人查看。
-- `安装说明.md` — 本说明。
-- `LICENSE`、`THIRD_PARTY_NOTICES.md` — 原创代码许可证及素材权利说明。
-
-主题不需要 `npm install`、构建命令或联网加载外部资源。
+主题不需要 `npm install`、构建命令或联网加载外部资源；从 GitHub 下载源码或通过 Git 地址安装时需要访问 GitHub。
 
 ## 方式 A：从 GitHub 源码安装
 
-1. 把仓库克隆或下载到固定位置，例如：
+1. 把仓库 `main` 克隆或下载到固定位置，例如：
 
    ```powershell
    git clone https://github.com/hamfreebird/dsh-columbina-theme.git C:\Users\<你的用户名>\Documents\dsh-columbina-theme
    ```
 
-   也可以从 GitHub 页面选择 **Code → Download ZIP** 后解压。请确认你选中的文件夹第一层直接含有 `package.json`、`cordis.patch.yml` 和 `client.js`。
+   也可以从 GitHub 页面选择 **Code → Download ZIP** 后解压。请确认 `package.json` 位于所选文件夹的第一层，且其中 `version` 为 `1.1.0`、`engines.dsh` 为 `^0.4.0-rc.1`。
 
 2. 打开 DeepSeek Harness，在左侧点 **插件**。
 
@@ -41,27 +38,7 @@
 
 > 从本地目录安装时，DSH 会直接引用该目录。**安装后不要移动或删除它**。
 
-## 方式 B：从 Release 压缩包安装
-
-1. 打开 [Releases](https://github.com/hamfreebird/dsh-columbina-theme/releases)，在 `v1.0.0` 中下载 zip 安装包。
-
-2. 将压缩包解压到一个固定位置，例如：
-
-   `C:\Users\<你的用户名>\Documents\Columbina-Theme\`
-
-   解压后会得到 `Columbina-Theme-v1.0.0\columbina-skin` 文件夹。
-
-3. 按“方式 A”的第 2–4 步打开 **插件 → 添加插件 → 安装第三方插件**。
-
-4. 在 **包名或地址** 中填入 `columbina-skin` 文件夹的完整路径，例如：
-
-   `C:\Users\<你的用户名>\Documents\Columbina-Theme\Columbina-Theme-v1.0.0\columbina-skin`
-
-   **不要直接填 `.zip` 路径**，也不要只填 `README.md` 等单个文件。
-
-5. 点 **安装**，确认 **Columbina theme / 哥伦比娅主题** 已启用。若界面未立即更新，按 **Ctrl+R**；新会话首页应出现主题主视觉。
-
-## 方式 C：直接用 Git 地址安装
+## 方式 B：直接用 Git 地址安装
 
 如果 DSH 所在环境可以访问 GitHub，也可以不手动下载仓库：
 
@@ -75,7 +52,7 @@
 
 3. 点 **安装**，确认 **Columbina theme / 哥伦比娅主题** 已启用；若界面未立即更新，按 **Ctrl+R**，再新建空白会话查看首页。
 
-> 该方式需要联网访问 GitHub 并使用 Git；本地目录和 Release 压缩包方式不需要联网。
+> 该方式需要联网访问 GitHub 并使用 Git；本地目录方式不需要联网。
 
 ## 启用后的行为
 
@@ -90,25 +67,33 @@
 - **暂时关闭**：在 **插件** 中关闭 **Columbina theme / 哥伦比娅主题**。样式、插槽和标题修改会随插件停用而移除；若界面没有立即刷新，按 **Ctrl+R**。
 - **卸载**：在插件页卸载 **Columbina theme / 哥伦比娅主题**，随后可以删除本地的插件目录。
 - **不要同时启用多个全窗主题**：启用本主题前，请先停用旧终端主题或其他全窗主题。
-- **从旧的本地 Columbina 包迁移**：旧包包名是 `@local/dsh-columbina-skin`，本仓库公开的包名是 `dsh-columbina-skin`。如果同一 profile 已经安装过旧包，请先在插件页卸载旧的 Columbina theme，再用本仓库根目录或 Release 中的 `columbina-skin` 安装，避免两个同名主题同时启用。
+- **从旧版本迁移**：旧本地包的包名是 `@local/dsh-columbina-skin`，从 v1.0.0 Release 安装的公开旧版是 `dsh-columbina-skin` 1.0.0。如果当前 profile 已经安装任一旧版本，请先在插件页卸载旧的 Columbina 主题，再安装本仓库 `main` 的 v1.1.0，避免版本冲突或多个全窗主题同时启用。
+- **使用 DSH 0.3.0-rc.5 时**：请改用 [v1.0.0 Release](https://github.com/hamfreebird/dsh-columbina-theme/releases/tag/v1.0.0)，不要安装当前 `main`。
 
 ## 故障排查
 
 - **安装并启用后没有变化**：确认开关已开启且当前 profile 正确，然后按 **Ctrl+R**；首页主视觉只在新会话的空白页出现。
-- **提示不兼容**：本主题只声明支持 `^0.3.0-rc.5`。请确认 DSH 版本；尚未验证的版本或系统需要先做兼容测试。
-- **提示已安装或不兼容旧包**：若以前装过 `@local/dsh-columbina-skin`，请先卸载旧包，再安装公开包 `dsh-columbina-skin`。
-- **没有鲸鱼尾动画**：先按 **Ctrl+R**；若仍不显示，请确认 `assets/running-whale.png` 完整保留。其他 DSH 版本可能已修复或改动了该资源路径，本主题的兼容范围仍以声明为准。
-- **更新 DSH 后样式错乱或失效**：先停用主题并向项目提交 Issue。本主题依赖 DSH 0.3.0-rc.5 的插槽与界面结构，宿主升级后可能需要适配。
+- **提示不兼容**：当前 `main`（1.1.0）只声明支持 `^0.4.0-rc.1`。DSH 0.3.0-rc.5 请使用 v1.0.0 Release；其他 DSH 版本尚未验证，需要先做兼容测试。不要为本插件授予版本豁免代替适配或使用正确版本。
+- **提示已安装或冲突**：若以前装过 `@local/dsh-columbina-skin` 或 `dsh-columbina-skin` 1.0.0，请先卸载旧包，再安装 v1.1.0。
+- **没有鲸鱼尾动画**：先按 **Ctrl+R**；若仍不显示，请确认 `assets/running-whale.png` 完整保留，且当前使用的是 DSH 0.4.0-rc.1。
+- **更新 DSH 后样式错乱或失效**：先停用主题并向项目提交 Issue。本主题依赖 DSH 0.4.0-rc.1 的插槽与界面结构，宿主升级后可能需要适配。
+
+## v1.1.0 升级说明
+
+- 版本从 1.0.0 升到 **1.1.0**，`engines.dsh` 从 `^0.3.0-rc.5` 改为 `^0.4.0-rc.1`。
+- DSH 0.4 在根插槽外包了一层 `display: contents` 的包装节点。v1.1.0 将依赖 `#root` 直接子级的选择器改为不依赖该层级的 `:has()` 选择器，修复了全窗透明框、侧栏毛玻璃、中心区域遮罩和 Windows 标题栏样式。
+- 壁纸、鲸鱼尾 APNG、图标、配色和文案未改动；`assets/running-whale.png` 与 DSH 0.4.0-rc.1 内置文件逐字节一致。
 
 ## 已验证与未验证
 
-- 已验证：主题原版在 DSH 0.3.0-rc.5 的 Windows 桌面版中安装并启用；检查了空白首页、进行中的对话和插件管理页的显示，并测试了主题资源响应。
-- 公开版变更：将包名从 `@local/dsh-columbina-skin` 改为 `dsh-columbina-skin`，补充 `engines.dsh`、许可证、第三方声明与公开文档；图片文件未改动。公开版完成了静态、清单和打包核验，并在临时隔离 profile 中验证了本地目录链接、Git 地址安装和 DSH 配置组合。
-- 未验证：其他 DSH 版本、其他操作系统、浏览器版 DSH 及移动端布局。
+- 已验证：v1.1.0 通过本地目录链接安装到隔离的 DSH 0.4.0-rc.1 / Windows Web profile，DSH 成功组合出 `columbina-skin` 行；使用无头浏览器检查了空白首页、插件管理页与主题样式，未出现页面控制台错误或警告，另以自动客户端测试验证了停用后的状态恢复。
+- 已验证：本机 DSH 0.4.0-rc.1 Windows 桌面版 profile 已从旧本地包切换为 v1.1.0，并确认对话页渲染和插槽注册正常。
+- 已验证：v1.0.0 的原始主题曾在 DSH 0.3.0-rc.5 的 Windows 桌面版中安装并检查。
+- 未验证：其他 DSH 版本、其他操作系统；本机桌面版的空白首页与插件页未另行人工操作检查（这两个页面已在隔离 Web profile 通过浏览器自动化检查）。
 
 ## 许可与素材
 
 - 原创代码与文档采用 **MIT**（Copyright (c) 2026 hamfreebird），见根目录 `LICENSE`。
-- `assets/running-whale.png` 来自 MIT 许可的 `@deepseek-ai/dsh-client-ui-chat` 0.3.0-rc.5（Copyright (c) 2026 DeepSeek），许可见 `THIRD_PARTY_NOTICES.md`。
+- `assets/running-whale.png` 来自 MIT 许可的 `@deepseek-ai/dsh-client-ui-chat` 0.4.0-rc.1（Copyright (c) 2026 DeepSeek；与 0.3.0-rc.5 的对应文件逐字节一致），许可见 `THIRD_PARTY_NOTICES.md`。
 - `assets/columbina-wallpaper.jpg` **不在 MIT 许可范围内**：由项目发起人提供，原作者与来源不详，版权归原作者 / 权利人所有；仅作非商业粉丝分享。如您是权利人并希望移除，请通过 GitHub Issues 联系。
 - 本项目是非官方粉丝作品，与 DeepSeek、HoYoverse / miHoYo 无关联；Columbina、原神及相关名称与角色权利归各自权利人所有。完整说明见 `THIRD_PARTY_NOTICES.md`。

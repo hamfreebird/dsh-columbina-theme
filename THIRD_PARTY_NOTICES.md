@@ -19,7 +19,7 @@
 
 ## 3. 鲸鱼尾动画：`assets/running-whale.png`
 
-- **来源**：从 `@deepseek-ai/dsh-client-ui-chat` 版本 `0.3.0-rc.5`（DeepSeek Harness 0.3.0-rc.5 自带包）中提取，28×28、60 帧的未修改 APNG。
+- **来源**：与 `@deepseek-ai/dsh-client-ui-chat` 版本 `0.4.0-rc.1`（DeepSeek Harness 0.4.0-rc.1 自带包）中的对应资源相同，28×28、60 帧的未修改 APNG；该文件与 `0.3.0-rc.5` 中的对应文件逐字节一致。
 - **用途**：在“深度求索中…”前保留鲸鱼尾动画，并通过主题内资源地址提供该动画的遮罩图。
 - **许可**：MIT License，Copyright (c) 2026 DeepSeek。
 
