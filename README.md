@@ -15,6 +15,7 @@ This project authorizes [DSH Plugin](https://dsh-plugin.org/) to list this repos
 - **字体**：正文使用无衬线字体栈；Columbina 字标使用衬线字体；中文诗句使用楷体与衬线回退；代码保持等宽。主题开启期间会覆盖“外观”中的字体选择。
 - **品牌与首页**：侧栏月牙标记、侧栏名称、首页标记和窗口标题统一为 Columbina 主题。新建空白会话时显示月相、`Columbina` 字标、副标题和“月光联系着你我，不论日夜”；界面文案提供简体中文与英文。
 - **其余界面**：菜单使用磨砂玻璃，插件目录卡片有玻璃衬底，选中文本和输入光标使用冰蓝强调色。
+- **侧栏切换**：仅在 Windows 桌面标题栏布局下，展开状态会隐藏遮挡月牙标识的“收起侧边栏”按钮；侧栏收起后保留可点击的展开按钮，`Ctrl+B` 仍可切换侧栏。
 - **鲸鱼尾动画**：保留“深度求索中…”前的鲸鱼尾动画。主题携带与 DSH 0.4.0-rc.1 包内相同的未修改 APNG，并把动画遮罩指向可读取的包内资源（最初用于规避 DSH 0.3.0-rc.5 的宿主资源空响应问题）。
 - **无额外运行依赖**：主题由 `client.js` 与宿主 React 提供，不需要 `npm install`、构建步骤或联网资源。
 
@@ -85,5 +86,6 @@ Columbina Theme is an unofficial, fan-made theme for the DeepSeek Harness web GU
 
 - **Current version**: 1.1.0. Tested with DSH 0.4.0-rc.1 on Windows (isolated web profile with browser automation, plus the Windows Desktop app). The manifest declares `engines.dsh: ^0.4.0-rc.1`; other versions and operating systems are untested, and changes to DSH's UI may break the styling. The earlier 1.0.0 release supports only DSH `^0.3.0-rc.5`.
 - **While enabled**, the theme forces dark appearance and overrides the host font choice. Disable the bundle to restore the host state.
+- **Sidebar toggle on Windows**: in the expanded state, the collapse button at the titlebar's top-left is hidden because it overlaps the crescent brand mark. The expand button remains when the sidebar is collapsed, and `Ctrl+B` still toggles the sidebar.
 - **Installation**: clone the `main` branch (v1.1.0) to a fixed directory and add the repository root as a local DSH plugin (Plugins → Add plugin → Install third-party plugin), or enter the repository's Git URL. The existing v1.0.0 release archive targets DSH 0.3.0-rc.5 only and must not be used with DSH 0.4.0-rc.1. No build step or npm dependency is required. See [INSTALL.zh-CN.md](INSTALL.zh-CN.md) for the full guide.
 - **Licensing**: original code and documentation are MIT © 2026 hamfreebird. The wallpaper is **not** MIT-licensed: it was provided by the project initiator; its original author and source are unknown; copyright remains with its original author/rights holder, and it is included for non-commercial fan sharing only. `running-whale.png` is MIT © 2026 DeepSeek, copied unmodified from `@deepseek-ai/dsh-client-ui-chat` 0.4.0-rc.1 (byte-identical to the file in 0.3.0-rc.5). Columbina, Genshin Impact and DeepSeek Harness names and related rights belong to their respective owners. This project is not affiliated with or endorsed by DeepSeek or HoYoverse/miHoYo. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

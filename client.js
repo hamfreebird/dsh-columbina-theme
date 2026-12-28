@@ -265,6 +265,21 @@ html[data-windows-titlebar] #root div:has(> [data-shell-bottom])::before {
   backdrop-filter: blur(24px) saturate(1.1);
 }
 
+/* On Windows the titlebar parks the sidebar toggle at the top-left, over the
+   crescent brand mark. Hide only the expanded-state collapse button; the
+   collapsed-state expand control and the host's Ctrl+B shortcut stay available. */
+html[data-windows-titlebar] #root div:has(> [data-shell-bottom]):not([data-sidebar-collapsed]) [data-sidebar-toggle] {
+  display: none !important;
+}
+
+/* A collapsed sidebar is zero-width and overflow-hidden. Its backdrop-filter
+   would make that column the containing block for the fixed expand button and
+   clip the button away; drop the filter only in this state so it stays usable. */
+html[data-windows-titlebar] #root div:has(> [data-shell-bottom])[data-sidebar-collapsed] div:has(> [data-slot="sidebar"]) {
+  -webkit-backdrop-filter: none !important;
+  backdrop-filter: none !important;
+}
+
 [data-composer-card] {
   background: linear-gradient(180deg, rgba(16, 26, 60, 0.66) 0%, rgba(8, 14, 38, 0.76) 100%) !important;
   -webkit-backdrop-filter: blur(26px) saturate(1.2);
